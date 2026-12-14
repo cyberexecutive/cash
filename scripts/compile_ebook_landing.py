@@ -43,8 +43,8 @@ PRICE_PIX = "R$ 37,60"
 PRICE_PIX_NUM = "37.60"
 PIX_SAVINGS = "R$ 9,40"
 
-CHECKOUT_URL = "https://CHECKOUT-PENDENTE-INSERIR-LINK-DO-EBOOK"
-GATEWAY_NAME = "checkout oficial criptografado"
+CHECKOUT_URL = "https://pay.cakto.com.br/3aonngu_1464478"
+GATEWAY_NAME = "checkout oficial da Cakto"
 CANONICAL_URL = "https://cyberexecutive.github.io/cash/ebook.html"
 OG_IMAGE_URL = "https://cyberexecutive.github.io/cash/imagens/ebook-preview/og-ebook.png"
 
